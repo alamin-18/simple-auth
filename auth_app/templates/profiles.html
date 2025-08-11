@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div>
+    <h1>Your name: {{ request.user.first_name }} {{ request.user.last_name }}</h1>
+    <h1>Your email: {{ request.user.email }}</h1>
+    <a href="{% url 'pass_change' %}" class="btn btn-warning">Change password</a>
+    <a href="{% url 'pass_change_2' %}" class="btn btn-warning">Change password Without Old</a>
+</div>
+{% endblock %}
